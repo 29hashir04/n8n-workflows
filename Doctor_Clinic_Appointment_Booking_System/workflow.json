@@ -422,11 +422,13 @@
   },
   "staticData": null,
   "meta": null,
+  "nodeGroups": [],
   "pinData": {},
   "versionId": "fdfc0e5b-7add-470f-97e5-96b6b759f74e",
   "activeVersionId": null,
   "versionCounter": 21,
   "triggerCount": 0,
+  "sourceWorkflowId": null,
   "tags": [],
   "shared": [
     {
@@ -443,6 +445,7 @@
         "type": "personal",
         "icon": null,
         "description": null,
+        "customTelemetryTags": [],
         "creatorId": "ee0472ac-5224-40b4-a822-f71f776399c1"
       }
     }

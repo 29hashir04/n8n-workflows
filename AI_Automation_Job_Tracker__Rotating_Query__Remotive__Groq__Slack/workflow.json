@@ -1125,11 +1125,13 @@
   "meta": {
     "templateCredsSetupCompleted": true
   },
+  "nodeGroups": [],
   "pinData": {},
   "versionId": "8517c97b-fc51-4106-a3aa-32419c843e5e",
   "activeVersionId": null,
   "versionCounter": 94,
   "triggerCount": 0,
+  "sourceWorkflowId": null,
   "tags": [],
   "shared": [
     {
@@ -1146,6 +1148,7 @@
         "type": "personal",
         "icon": null,
         "description": null,
+        "customTelemetryTags": [],
         "creatorId": "ee0472ac-5224-40b4-a822-f71f776399c1"
       }
     }
